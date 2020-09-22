@@ -6,7 +6,7 @@ Basically, put your theme files (blade.php) in here (that’s your Laravel app):
 
 and from settings page change theme field from "blublog" to "your_theme_name".
 
-* **If your theme do not have some view, BLUblog will use the default theme. If for some reason default theme is missing or corrupt, BLUblog will throw 403 error.**
+* **If your theme do not have some view, BLUblog will use the default theme. If for some reason default theme is missing or corrupt, BLUblog will throw BlublogViewNotFound Exception with custom error page and info.**
 
 Default theme is in
 
