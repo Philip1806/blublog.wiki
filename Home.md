@@ -1,10 +1,14 @@
 ### Welcome to the BLUblog wiki!
+Will be written after the first beta version.
 
 Table of contents
-- [Creating and managing posts](https://github.com/Philip1806/blublog/wiki/Creating-and-managing-posts)
+- Creating and managing posts
+- BLUblog status, access codes and revisions
+- Image/file settings
+- Detailed instructions for installing
 - Post types
-- [Comments](https://github.com/Philip1806/blublog/wiki/Comments)
-- [User Permissions](https://github.com/Philip1806/blublog/wiki/User-Permissions)
-- [Theme development](https://github.com/Philip1806/blublog/wiki/Theme-development)
+- Comments
+- User Roles and Permissions
+- Theme development
 - Integrating BLUblog to your application (BLUblog functions)
 - API
